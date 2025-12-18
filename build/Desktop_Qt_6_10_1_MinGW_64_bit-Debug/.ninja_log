@@ -1,0 +1,24 @@
+# ninja log v6
+96	348	7873586623793978	src/JOMT_autogen/timestamp	ab78eeb3b2783fea
+96	348	7873586623793978	C:/Users/frank/Downloads/jomt-master/jomt-master/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/src/JOMT_autogen/mocs_compilation.cpp	ab78eeb3b2783fea
+1156	3324	7870060800219278	src/CMakeFiles/JOMT.dir/plot_parameters.cpp.obj	42bd03a3647eec7c
+1031	1105	7870060799610888	C:/Users/frank/Downloads/jomt-master/jomt-master/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/src/JOMT_autogen/6WJNPILU4A/qrc_resource.cpp	cb1498cca2fb2e46
+96	348	7873586623793978	src/JOMT_autogen/mocs_compilation.cpp	ab78eeb3b2783fea
+96	348	7873586623793978	C:/Users/frank/Downloads/jomt-master/jomt-master/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/src/JOMT_autogen/timestamp	ab78eeb3b2783fea
+6295	13012	7873586685806421	src/JOMT.exe	fead49fe0c395161
+1236	1360	7870060801006430	src/CMakeFiles/JOMT.dir/JOMT_autogen/6WJNPILU4A/qrc_resource.cpp.obj	54e724fbf917d211
+847	3543	7870079753496521	src/CMakeFiles/JOMT.dir/JOMT_autogen/mocs_compilation.cpp.obj	4c480f2aaff8c298
+1031	1105	7870060799610888	src/JOMT_autogen/6WJNPILU4A/qrc_resource.cpp	cb1498cca2fb2e46
+1119	4497	7870060799800183	src/CMakeFiles/JOMT.dir/mainwindow.cpp.obj	6c3eeba88770fb1f
+1130	5068	7870060799958139	src/CMakeFiles/JOMT.dir/benchmark_results.cpp.obj	1077153cd2fc83e3
+855	3552	7870079753590354	src/CMakeFiles/JOMT.dir/main.cpp.obj	2b1b9e3799fdfc78
+1229	5386	7870060800942171	src/CMakeFiles/JOMT.dir/series_dialog.cpp.obj	2e391f72c4242579
+349	6295	7873586626334447	src/CMakeFiles/JOMT.dir/pc_benchmark.cpp.obj	4fd37066045df7c4
+1142	5616	7870060800078876	src/CMakeFiles/JOMT.dir/result_parser.cpp.obj	b092a826ed061783
+1170	5922	7870060800315377	src/CMakeFiles/JOMT.dir/commandline_handler.cpp.obj	f58004e5930c1593
+1216	10118	7870060800781665	src/CMakeFiles/JOMT.dir/plotter_3dbars.cpp.obj	584d6fbc5d7455d0
+1223	10210	7870060800864973	src/CMakeFiles/JOMT.dir/plotter_3dsurface.cpp.obj	477324b5c8e76dc3
+1209	10335	7870060800750080	src/CMakeFiles/JOMT.dir/plotter_boxchart.cpp.obj	f42ea795396efda0
+1200	10477	7870060800633374	src/CMakeFiles/JOMT.dir/plotter_barchart.cpp.obj	6c4e8273ba08e30f
+1191	10625	7870060800581684	src/CMakeFiles/JOMT.dir/plotter_linechart.cpp.obj	40d8f7f376f7799c
+347	6407	7873559141149457	src/CMakeFiles/JOMT.dir/result_selector.cpp.obj	6a29cc2b8c87a8fd

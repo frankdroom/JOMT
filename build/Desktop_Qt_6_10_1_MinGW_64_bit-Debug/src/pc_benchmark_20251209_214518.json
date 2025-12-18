@@ -1,0 +1,156 @@
+{
+    "benchmarks": [
+        {
+            "cpu_time": 10473750,
+            "items_per_second": 4535147392.29025,
+            "iterations": 5000000,
+            "name": "CPU/IntegerOps/5000000",
+            "real_time": 11025000,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "CPU/IntegerOps/5000000",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "cpu_time": 562644049.9999999,
+            "items_per_second": 33413665.35378807,
+            "iterations": 2500000,
+            "name": "CPU/FloatOps/2500000",
+            "real_time": 598557500,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "CPU/FloatOps/2500000",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "cpu_time": 52867803,
+            "iterations": 500000,
+            "name": "CPU/MixedOps/500000",
+            "real_time": 56847100,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "CPU/MixedOps/500000",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "bytes_per_second": 2584527197.015285,
+            "cpu_time": 101785250,
+            "iterations": 1,
+            "name": "Memory/SequentialRead/256",
+            "real_time": 103862500,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Memory/SequentialRead/256",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "bytes_per_second": 217119553.49809915,
+            "cpu_time": 1199258142,
+            "iterations": 1,
+            "name": "Memory/RandomAccess/256",
+            "real_time": 1236348600,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Memory/RandomAccess/256",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "bytes_per_second": 2723549155.9025946,
+            "cpu_time": 94618464,
+            "iterations": 1,
+            "name": "Memory/Write/256",
+            "real_time": 98560900,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Memory/Write/256",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "bytes_per_second": 2202483574.4652247,
+            "cpu_time": 4760880,
+            "iterations": 1,
+            "name": "Disk/SequentialWrite/100",
+            "real_time": 47608800,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Disk/SequentialWrite/100",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "cpu_time": -100,
+            "iterations": 1,
+            "name": "Disk/SequentialRead/100",
+            "real_time": -1000,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Disk/SequentialRead/100",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        },
+        {
+            "bytes_per_second": 1782653.458782928,
+            "cpu_time": 86163689.99999999,
+            "iterations": 1000,
+            "name": "Disk/RandomAccess/1024",
+            "real_time": 574424600,
+            "repetition_index": 0,
+            "repetitions": 0,
+            "run_name": "Disk/RandomAccess/1024",
+            "run_type": "iteration",
+            "threads": 1,
+            "time_unit": "ns"
+        }
+    ],
+    "context": {
+        "caches": [
+            {
+                "level": 1,
+                "num_sharing": 2,
+                "size": 32768,
+                "type": "Data"
+            },
+            {
+                "level": 1,
+                "num_sharing": 2,
+                "size": 32768,
+                "type": "Instruction"
+            },
+            {
+                "level": 2,
+                "num_sharing": 2,
+                "size": 262144,
+                "type": "Unified"
+            },
+            {
+                "level": 3,
+                "num_sharing": 20,
+                "size": 8388608,
+                "type": "Unified"
+            }
+        ],
+        "cpu_scaling_enabled": false,
+        "date": "09/12/25 21:45:26",
+        "executable": "pc_benchmark.exe",
+        "host_name": "Frankie",
+        "library_build_type": "release",
+        "load_avg": [
+        ],
+        "mhz_per_cpu": 1995,
+        "num_cpus": 20
+    }
+}

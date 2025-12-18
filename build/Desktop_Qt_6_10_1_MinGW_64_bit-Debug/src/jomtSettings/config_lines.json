@@ -1,0 +1,50 @@
+{
+    "autoReload": true,
+    "axis.x.labelFormat": "%g",
+    "axis.x.labelSize": 9,
+    "axis.x.log": false,
+    "axis.x.logBase": 10,
+    "axis.x.max": 2,
+    "axis.x.min": 0,
+    "axis.x.mticks": 0,
+    "axis.x.ticks": 9,
+    "axis.x.title": true,
+    "axis.x.titleSize": 9,
+    "axis.x.titleText": "Argument 1",
+    "axis.x.visible": true,
+    "axis.y.labelFormat": "%g",
+    "axis.y.labelSize": 9,
+    "axis.y.log": false,
+    "axis.y.logBase": 10,
+    "axis.y.max": 1500000000,
+    "axis.y.min": 0,
+    "axis.y.mticks": 0,
+    "axis.y.ticks": 5,
+    "axis.y.title": true,
+    "axis.y.titleSize": 9,
+    "axis.y.titleText": "Real time (ns)",
+    "axis.y.visible": true,
+    "baseline": -1,
+    "legend.align": "Top",
+    "legend.fontSize": 9,
+    "legend.visible": true,
+    "series": [
+        {
+            "newColor": "#38ad6b",
+            "newName": "Memory",
+            "oldName": "Memory"
+        },
+        {
+            "newColor": "#3c84a7",
+            "newName": "Disk",
+            "oldName": "Disk"
+        },
+        {
+            "newColor": "#eb8817",
+            "newName": "CPU",
+            "oldName": "CPU"
+        }
+    ],
+    "theme": "Dark",
+    "timeUnit": "ns"
+}

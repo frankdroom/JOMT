@@ -1,0 +1,57 @@
+{
+    "autoReload": true,
+    "axis.x.labelSize": 9,
+    "axis.x.max": "",
+    "axis.x.min": "",
+    "axis.x.title": true,
+    "axis.x.titleSize": 9,
+    "axis.x.titleText": "Argument 1",
+    "axis.x.value.angle": "Right",
+    "axis.x.value.position": "None",
+    "axis.x.visible": true,
+    "axis.y.labelFormat": "%g",
+    "axis.y.labelSize": 9,
+    "axis.y.log": false,
+    "axis.y.logBase": 10,
+    "axis.y.max": 1500000000,
+    "axis.y.min": 0,
+    "axis.y.mticks": 0,
+    "axis.y.ticks": 4,
+    "axis.y.title": true,
+    "axis.y.titleSize": 9,
+    "axis.y.titleText": "Real time (ns)",
+    "axis.y.visible": true,
+    "baseline": -1,
+    "legend.align": "Top",
+    "legend.fontSize": 9,
+    "legend.visible": true,
+    "series": [
+        {
+            "newColor": "#209fdf",
+            "newName": "Memory/X/256",
+            "oldName": "Memory/X/256"
+        },
+        {
+            "newColor": "#99ca53",
+            "newName": "Disk/X/100",
+            "oldName": "Disk/X/100"
+        },
+        {
+            "newColor": "#f6a625",
+            "newName": "Disk/X/1024",
+            "oldName": "Disk/X/1024"
+        },
+        {
+            "newColor": "#6d5fd5",
+            "newName": "CPU/X/5000000",
+            "oldName": "CPU/X/5000000"
+        },
+        {
+            "newColor": "#bf593e",
+            "newName": "CPU/X/2500000",
+            "oldName": "CPU/X/2500000"
+        }
+    ],
+    "theme": "Light",
+    "timeUnit": "ns"
+}
